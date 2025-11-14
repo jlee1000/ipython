@@ -1,0 +1,26 @@
+[
+  {
+    "id": "AP-R123-45",
+    "title": "Road Safety Audit Guidelines",
+    "category": "Road Safety",
+    "year": 2023,
+    "description": "Comprehensive guidelines for conducting road safety audits on Australian road networks.",
+    "url": "https://austroads.com.au/publications/road-safety"
+  },
+  {
+    "id": "AP-R234-56",
+    "title": "Pavement Design Guidelines",
+    "category": "Pavement Engineering",
+    "year": 2022,
+    "description": "Best practices and standards for pavement design in Australia and New Zealand.",
+    "url": "https://austroads.com.au/publications/pavement"
+  },
+  {
+    "id": "AP-T345-67",
+    "title": "Traffic Management Standards",
+    "category": "Traffic Management",
+    "year": 2023,
+    "description": "Standards and guidelines for traffic management on road networks.",
+    "url": "https://austroads.com.au/publications/traffic"
+  }
+]
